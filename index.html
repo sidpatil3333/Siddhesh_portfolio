@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siddhesh Patil</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background: linear-gradient(to right, #e0eafc, #cfdef3);
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        text-align: center;
+        padding: 25px;
+        position: sticky;
+        top: 0;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffd369;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        margin-top: 10px;
+        font-size: 18px;
+        color: #555;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background: #667eea;
+        color: white;
+        border-radius: 25px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #764ba2;
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+
+    .container {
+        width: 85%;
+        margin: auto;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin: 15px 0;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    @media(max-width: 768px) {
+        .hero h1 {
+            font-size: 28px;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Siddhesh Patil</h1>
+    <p>B.Tech CSE Student | Web Developer</p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hello, I'm Siddhesh 👋</h1>
+    <p>Passionate Developer | Tech Enthusiast</p>
+    <a href="https://github.com/sidpatil3333" class="btn" target="_blank">View GitHub</a>
+</section>
+
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>I am a 3rd year B.Tech Computer Science Engineering student from D.Y. Patil School of Engineering and Management, Kolhapur.</p>
+            <p>I am passionate about web development, AI, and building innovative projects.</p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <div class="container">
+        <h2>Education</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>B.Tech CSE</h3>
+                <p>D.Y. Patil School of Engineering and Management</p>
+            </div>
+            <div class="card">
+               
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2>Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>E-Learning Website</h3>
+                <p>Online learning platform with course features.</p>
+            </div>
+            <div class="card">
+                <h3>Chatbot</h3>
+                <p>AI-based chatbot for answering user queries.</p>
+            </div>
+        </div>
+        <div class="card">
+            <a href="https://github.com/sidpatil3333" target="_blank">View More Projects on GitHub</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Achievements</h2>
+        <div class="card">
+            <p>✔ Participated in College Level Hackathons</p>
+            <p>✔ Participated in Internal SIH Hackathon</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Internship</h2>
+        <div class="card">
+            <p>Completed internship at Domain Training and Placement Center, Kolhapur.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Hobbies</h2>
+        <div class="card">
+            <p>Traveling 🌍</p>
+            <p>Learning new technologies 💡</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>Contact</h2>
+        <div class="card">
+            <p>Email: siddheshkvtm@gmail.com</p>
+            <p>
+                <a href="https://www.linkedin.com/in/siddhesh-patil-63177035b" target="_blank">
+                    LinkedIn Profile
+                </a>
+            </p>
+            <p>
+                <a href="https://github.com/sidpatil3333" target="_blank">
+                    GitHub Profile
+                </a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Siddhesh Patil | Portfolio</p>
+</footer>
+
+</body>
+</html>
